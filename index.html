@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="escudo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gloock&display=swap" rel="stylesheet">
+    <title>Portal Municipal - Sonsón</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-city"></i>
+                <span>SONSÓN</span>>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="#inicio" class="nav-link" data-section="inicio">INICIO</a>
+                <a href="#hoteles" class="nav-link" data-section="hoteles">HOTELES</a>
+                <a href="#turismo" class="nav-link" data-section="turismo">TURISMO</a>
+                <a href="#emprendimientos" class="nav-link" data-section="emprendimientos">EMPRENDIMIENTOS</a>
+            </div>
+
+            <div class="search-container">
+                <input type="text" class="search-input" id="searchInput" placeholder="Buscar...">
+                <button class="search-btn" id="searchBtn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Inicio -->
+    <section id="inicio" class="section active">
+        <div class="hero">
+            <div class="carousel-container">
+                <div class="carousel" id="carousel">
+                    <div class="carousel-slide active">
+                        <img src="img1.jpg" alt="Vista de la ciudad">
+                        <div class="carousel-content">
+                            <h2>Bienvenidos a Nuestra Ciudad</h2>
+                            <p>Descubre todo lo que tenemos para ofrecerte</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="img2.jpeg" alt="Arquitectura local">
+                        <div class="carousel-content">
+                            <h2>Patrimonio y Cultura</h2>
+                            <p>Explora nuestra rica historia y tradiciones</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="img8.webp" alt="Naturaleza">
+                        <div class="carousel-content">
+                            <h2>Naturaleza y Paisajes</h2>
+                            <p>Conecta con la belleza natural de nuestro municipio</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn prev" id="prevBtn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-btn next" id="nextBtn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                <div class="carousel-indicators" id="indicators"></div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="content-grid">
+                <div class="map-section">
+                    <h3>Mapa Municipal</h3>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15880.030801548253!2d-75.32009826697087!3d5.712023259620738!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e46c2cc9192bdb3%3A0x29d7770adc36fb72!2sSons%C3%B3n%2C%20Antioquia!5e0!3m2!1ses-419!2sco!4v1760552937450!5m2!1ses-419!2sco" width="100%" height="250" style="border:0;"
+                                allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+
+                <div class="important-cards">
+                    <h3>Información Importante</h3>
+                    <div class="cards-grid">
+                        <div class="info-card">
+                            <div class="card-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <h4>Emergencias</h4>
+                            <p>Línea de atención 24/7</p>
+                            <span class="highlight">123</span>
+                        </div>
+                        <div class="info-card">
+                            <div class="card-icon">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <h4>Alcaldía</h4>
+                            <p>Horario de atención</p>
+                            <span class="highlight">8:00 AM - 5:00 PM</span>
+                        </div>
+                        <div class="info-card">
+                            <div class="card-icon">
+                                <i class="fas fa-calendar"></i>
+                            </div>
+                            <h4>Eventos</h4>
+                            <p>Próximas actividades</p>
+                            <span class="highlight">Ver calendario</span>
+                        </div>
+                        <div class="info-card">
+                            <div class="card-icon">
+                                <i class="fas fa-bus"></i>
+                            </div>
+                            <h4>Transporte</h4>
+                            <p>Rutas y horarios</p>
+                            <span class="highlight">Consultar</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Hoteles -->
+    <section id="hoteles" class="section">
+        <div class="container">
+            <h2 class="section-title">Hoteles y Alojamiento</h2>
+            <div class="hotels-grid">
+                <div class="hotel-card">
+                    <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=400&h=250&fit=crop" alt="Hotel Plaza Central">
+                    <div class="hotel-info">
+                        <h3>Hotel Plaza Central</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>Ubicado en el corazón de la ciudad, ofrece habitaciones cómodas con vista al parque principal. Incluye desayuno buffet, WiFi gratuito y servicio de habitaciones 24 horas.</p>
+                        <div class="hotel-features">
+                            <span class="feature"><i class="fas fa-wifi"></i> WiFi Gratis</span>
+                            <span class="feature"><i class="fas fa-swimming-pool"></i> Piscina</span>
+                            <span class="feature"><i class="fas fa-utensils"></i> Restaurante</span>
+                        </div>
+                        <div class="hotel-price">Desde $120.000/noche</div>
+                    </div>
+                </div>
+
+                <div class="hotel-card">
+                    <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=400&h=250&fit=crop" alt="Hotel Montaña Verde">
+                    <div class="hotel-info">
+                        <h3>Hotel Montaña Verde</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <p>Perfecto para los amantes de la naturaleza, rodeado de montañas y senderos ecológicos. Ofrece actividades al aire libre y una experiencia única de turismo rural.</p>
+                        <div class="hotel-features">
+                            <span class="feature"><i class="fas fa-hiking"></i> Senderismo</span>
+                            <span class="feature"><i class="fas fa-spa"></i> Spa</span>
+                            <span class="feature"><i class="fas fa-mountain"></i> Vista Montaña</span>
+                        </div>
+                        <div class="hotel-price">Desde $95.000/noche</div>
+                    </div>
+                </div>
+
+                <div class="hotel-card">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=400&h=250&fit=crop" alt="Hostal Familiar">
+                    <div class="hotel-info">
+                        <h3>Hostal Familiar</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <p>Opción económica y acogedora para viajeros que buscan comodidad sin lujos. Ambiente familiar, desayuno casero y excelente ubicación cerca del transporte público.</p>
+                        <div class="hotel-features">
+                            <span class="feature"><i class="fas fa-coffee"></i> Desayuno</span>
+                            <span class="feature"><i class="fas fa-parking"></i> Parking</span>
+                            <span class="feature"><i class="fas fa-heart"></i> Ambiente Familiar</span>
+                        </div>
+                        <div class="hotel-price">Desde $45.000/noche</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Turismo -->
+    <section id="turismo" class="section">
+        <div class="container">
+            <h2 class="section-title">Sitios Turísticos</h2>
+            <div class="tourism-grid">
+                <div class="tourism-card">
+                    <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=250&fit=crop" alt="Parque Central">
+                    <div class="tourism-info">
+                        <h3>Parque Central</h3>
+                        <div class="location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Centro Histórico
+                        </div>
+                        <p>El corazón de nuestra ciudad, perfecto para caminar, relajarse y disfrutar de eventos culturales. Cuenta con fuentes ornamentales, jardines y monumentos históricos.</p>
+                        <div class="tourism-details">
+                            <div class="detail">
+                                <strong>Horario:</strong> 24 horas
+                            </div>
+                            <div class="detail">
+                                <strong>Entrada:</strong> Gratuita
+                            </div>
+                            <div class="detail">
+                                <strong>Actividades:</strong> Caminatas, fotografía, eventos
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tourism-card">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=250&fit=crop" alt="Mirador Las Águilas">
+                    <div class="tourism-info">
+                        <h3>Mirador Las Águilas</h3>
+                        <div class="location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Zona Alta - 15km del centro
+                        </div>
+                        <p>Vista panorámica espectacular de toda la ciudad y valles circundantes. Ideal para el amanecer y atardecer. Incluye senderos ecológicos y área de picnic.</p>
+                        <div class="tourism-details">
+                            <div class="detail">
+                                <strong>Horario:</strong> 6:00 AM - 6:00 PM
+                            </div>
+                            <div class="detail">
+                                <strong>Entrada:</strong> $5.000
+                            </div>
+                            <div class="detail">
+                                <strong>Actividades:</strong> Senderismo, fotografía, picnic
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tourism-card">
+                    <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=250&fit=crop" alt="Museo de Historia Local">
+                    <div class="tourism-info">
+                        <h3>Museo de Historia Local</h3>
+                        <div class="location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Calle Principal #45
+                        </div>
+                        <p>Descubre la rica historia de nuestro municipio a través de exposiciones interactivas, artefactos antiguos y relatos de los primeros pobladores.</p>
+                        <div class="tourism-details">
+                            <div class="detail">
+                                <strong>Horario:</strong> Mar-Dom 9:00 AM - 5:00 PM
+                            </div>
+                            <div class="detail">
+                                <strong>Entrada:</strong> $8.000 adultos, $4.000 niños
+                            </div>
+                            <div class="detail">
+                                <strong>Actividades:</strong> Visitas guiadas, talleres
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tourism-card">
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=250&fit=crop" alt="Reserva Natural El Bosque">
+                    <div class="tourism-info">
+                        <h3>Reserva Natural El Bosque</h3>
+                        <div class="location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Vía Rural km 8
+                        </div>
+                        <p>Área protegida con diversidad de flora y fauna nativa. Perfecto para ecoturismo, observación de aves y conexión con la naturaleza.</p>
+                        <div class="tourism-details">
+                            <div class="detail">
+                                <strong>Horario:</strong> 7:00 AM - 4:00 PM
+                            </div>
+                            <div class="detail">
+                                <strong>Entrada:</strong> $12.000
+                            </div>
+                            <div class="detail">
+                                <strong>Actividades:</strong> Ecoturismo, avistamiento de aves
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Emprendimientos -->
+    <section id="emprendimientos" class="section">
+        <div class="container">
+            <h2 class="section-title">Emprendimientos Locales</h2>
+            <div class="business-grid">
+                <div class="business-card">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&h=250&fit=crop" alt="Café Aroma Local">
+                    <div class="business-info">
+                        <h3>Café Aroma Local</h3>
+                        <div class="business-category">Gastronomía</div>
+                        <p>Café artesanal de granos cultivados en las montañas locales. Especialidad en métodos de preparación tradicionales y postres caseros.</p>
+                        <div class="business-details">
+                            <div class="price">
+                                <i class="fas fa-tag"></i>
+                                <span>Café desde $3.500 - Postres desde $6.000</span>
+                            </div>
+                            <div class="address">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Carrera 12 #34-56, Centro</span>
+                            </div>
+                            <div class="contact">
+                                <i class="fas fa-phone"></i>
+                                <span>+57 300 123 4567</span>
+                            </div>
+                            <div class="hours">
+                                <i class="fas fa-clock"></i>
+                                <span>Lun-Sáb: 7:00 AM - 8:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="business-card">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=400&h=250&fit=crop" alt="Artesanías Don Pedro">
+                    <div class="business-info">
+                        <h3>Artesanías Don Pedro</h3>
+                        <div class="business-category">Artesanías</div>
+                        <p>Productos artesanales únicos elaborados por maestros locales. Cerámicas, tejidos y objetos decorativos que reflejan nuestra cultura.</p>
+                        <div class="business-details">
+                            <div class="price">
+                                <i class="fas fa-tag"></i>
+                                <span>Cerámicas desde $15.000 - Tejidos desde $25.000</span>
+                            </div>
+                            <div class="address">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Plaza de Mercado, Local 15</span>
+                            </div>
+                            <div class="contact">
+                                <i class="fas fa-phone"></i>
+                                <span>+57 310 987 6543</span>
+                            </div>
+                            <div class="hours">
+                                <i class="fas fa-clock"></i>
+                                <span>Mar-Dom: 9:00 AM - 6:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="business-card">
+                    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=400&h=250&fit=crop" alt="Panadería La Tradición">
+                    <div class="business-info">
+                        <h3>Panadería La Tradición</h3>
+                        <div class="business-category">Panadería</div>
+                        <p>Pan fresco horneado diariamente con recetas familiares de más de 50 años. Especialidad en pan integral y productos sin gluten.</p>
+                        <div class="business-details">
+                            <div class="price">
+                                <i class="fas fa-tag"></i>
+                                <span>Pan desde $1.200 - Tortas desde $35.000</span>
+                            </div>
+                            <div class="address">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Calle 8 #23-45, Barrio San José</span>
+                            </div>
+                            <div class="contact">
+                                <i class="fas fa-phone"></i>
+                                <span>+57 320 456 7890</span>
+                            </div>
+                            <div class="hours">
+                                <i class="fas fa-clock"></i>
+                                <span>Lun-Sáb: 5:00 AM - 7:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="business-card">
+                    <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=400&h=250&fit=crop" alt="Granja Orgánica Verde">
+                    <div class="business-info">
+                        <h3>Granja Orgánica Verde</h3>
+                        <div class="business-category">Productos Orgánicos</div>
+                        <p>Frutas y verduras orgánicas cultivadas sin químicos. Productos frescos directo del campo a tu mesa, respetando el medio ambiente.</p>
+                        <div class="business-details">
+                            <div class="price">
+                                <i class="fas fa-tag"></i>
+                                <span>Verduras desde $2.000 - Frutas desde $4.000</span>
+                            </div>
+                            <div class="address">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Vereda El Paraíso, Finca La Esperanza</span>
+                            </div>
+                            <div class="contact">
+                                <i class="fas fa-phone"></i>
+                                <span>+57 315 234 5678</span>
+                            </div>
+                            <div class="hours">
+                                <i class="fas fa-clock"></i>
+                                <span>Lun-Vie: 6:00 AM - 4:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="./script.js"></script>
+        <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3 class="footer-heading">Sonsón</h3>
+                    <p>El portal oficial de nuestra ciudad, donde encontraras todo lo que necesitas saber.</p>
+                </div>
+                <div>
+                    <h3 class="footer-heading">Enlaces rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Inicio</a></li>
+                        <li><a href="#" class="footer-link">Turismo</a></li>
+                        <li><a href="#" class="footer-link">Hoteles</a></li>
+                        <li><a href="#" class="footer-link">Emprendimientos</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer-heading">Contacto</h3>
+                    <ul class="footer-contact">
+                        <li>
+                            <i data-feather="map-pin" class="icon-sm"></i>
+                            <span class="footer-text">Calle Principal #123</span>
+                        </li>
+                        <li>
+                            <i data-feather="phone" class="icon-sm"></i>
+                            <span class="footer-text">+123 456 7890</span>
+                        </li>
+                        <li>
+                            <i data-feather="mail" class="icon-sm"></i>
+                            <span class="footer-text">info@municipalidad.com</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer-heading">Redes sociales</h3>
+                    <div class="social-row">
+                        <a href="#" class="social-link">
+                            <i data-feather="facebook" class="icon-md"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i data-feather="twitter" class="icon-md"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i data-feather="instagram" class="icon-md"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i data-feather="youtube" class="icon-md"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Municipio de Sonsón. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
